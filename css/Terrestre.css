@@ -1,0 +1,79 @@
+h1{
+
+color:rgb(255, 0, 0);
+font-size:45px;
+font-family:'Arial'; 
+}
+h2{
+
+color:rgb(0, 255, 0);
+font-size:35px;
+}
+h3{
+
+color:rgb(1, 115, 255);
+font-size:30px;
+}
+
+p{
+
+    color:rgb(6, 48, 255);
+    font-size:20px;
+}
+
+img{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #84f527d3; 
+}
+
+video{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #84f527d3; 
+
+}
+
+body{
+    background: url("../Imagenes/fondo.carre.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+div{ 
+width: 75%;
+background: rgba(35, 229, 148, 0.616);
+margin: 25px;
+padding: 5px;
+border: 5px solid rgba(27, 204, 65, 0.459) ;
+}
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 20px;
+background: rgba(150, 156, 57, 0.795) ;
+padding: 15px;
+display: inline-block;
+color: rgba(14, 15, 14, 0.815);
+box-shadow: 8px 8px 8px rgba(99, 145, 172, 0.74);
+}
+
+a:hover{
+box-shadow: 4px 4px 4px rgba(223, 235, 120, 0.651) ;
+background: rgba(138, 180, 175, 0.712) ;
+color: rgba(1, 7, 2, 0.733) ;
+}
+
+
+a:active{
+box-shadow: none;
+background: rgba(155, 211, 158, 0.747) ;
+color: black;
+
+}
